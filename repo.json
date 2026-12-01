@@ -1,0 +1,57 @@
+{
+  "repo": "HP-Z-Workstations-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP Z Workstations",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Z Workstations (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "workstations"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/HP Z Workstations/HP Z2 Mini G4 Workstation ",
+      "slug": "hp-z2-mini-g4-workstation-efi",
+      "title_en": "HP Z2 Mini G4 Workstation",
+      "folder": "HP-Z2-Mini-G4-Workstation",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/HP Z Workstations/HP Z2 SFF G5 Workstation",
+      "slug": "hp-z2-sff-g5-efi",
+      "title_en": "HP Z2 SFF G5",
+      "folder": "HP-Z2-SFF-G5",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/HP Z Workstations/HP Z2 Tower G5 Workstation",
+      "slug": "hp-z2-tower-g5-efi",
+      "title_en": "HP Z2 Tower G5",
+      "folder": "HP-Z2-Tower-G5",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/HP Z Workstations/HP Z230 Tower Workstation",
+      "slug": "hp-z230-i5-4590-efi",
+      "title_en": "HP Z230",
+      "folder": "HP-Z230",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/HP Z Workstations/HP Z240 Tower Workstation",
+      "slug": "hp-z240-efi",
+      "title_en": "HP Z240 Tower",
+      "folder": "HP-Z240-Tower",
+      "version": "1.0.8"
+    }
+  ]
+}
