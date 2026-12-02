@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **HP Z2 Mini G4 Workstation** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z2-Mini-G4-Workstation-EFI.7z) · [Details](https://ocboot.com/hp-z2-mini-g4-workstation-efi/)
-- **HP Z2 SFF G5** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z2-SFF-G5-EFI.7z) · [Details](https://ocboot.com/hp-z2-sff-g5-efi/)
-- **HP Z2 Tower G5** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z2-Tower-G5-EFI.7z) · [Details](https://ocboot.com/hp-z2-tower-g5-efi/)
-- **HP Z230** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z230-EFI.7z) · [Details](https://ocboot.com/hp-z230-i5-4590-efi/)
-- **HP Z240 Tower** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z240-Tower-EFI.7z) · [Details](https://ocboot.com/hp-z240-efi/)
+- **HP Z2 Mini G4 Workstation** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z2-Mini-G4-Workstation-EFI.7z) · [Details](https://ocboot.com/hp-z2-mini-g4-workstation-hackintosh-efi/)
+- **HP Z2 SFF G5** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z2-SFF-G5-EFI.7z) · [Details](https://ocboot.com/hp-z2-sff-g5-hackintosh-efi/)
+- **HP Z2 Tower G5** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z2-Tower-G5-EFI.7z) · [Details](https://ocboot.com/hp-z2-tower-g5-hackintosh-efi/)
+- **HP Z230** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z230-EFI.7z) · [Details](https://ocboot.com/hp-z230-i5-4590-hackintosh-efi/)
+- **HP Z240 Tower** — [EFI Download](https://github.com/ocboot/HP-Z-Workstations-Hackintosh-EFI/releases/download/latest/HP-Z240-Tower-EFI.7z) · [Details](https://ocboot.com/hp-z240-hackintosh-efi/)
 
 ## Installation Guide
 
